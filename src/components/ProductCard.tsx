@@ -29,12 +29,6 @@ export const ProductCard = (props: IProps) => {
         {txtSlicer(ProductData.description)}
       </p>
 
-      <div className="product-card__colors">
-        <span className="product-card__color"></span>
-        <span className="product-card__color"></span>
-        <span className="product-card__color"></span>
-      </div>
-
       <div className="product-card__details">
         <span className="product-card__price">{ProductData.price}</span>
         <div className="product-card__category">
