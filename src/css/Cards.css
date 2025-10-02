@@ -1,0 +1,19 @@
+.cards {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.add-product {
+  width: 20%;
+  margin: 2px 40vw;
+  border: none;
+  color: white;
+  margin: 2px 5%;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+  background-color: blue;
+}

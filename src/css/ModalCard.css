@@ -1,0 +1,87 @@
+.modal-overlay {
+  position: fixed;
+  top: 3%;
+  width: 300px;
+  left: 50%;
+  transform: translate(-50%);
+  padding: 14px;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin: 2px;
+}
+
+.form-input {
+  outline: none;
+  margin: 3px 0;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  border: none;
+}
+
+.form-input:focus {
+  border: 2px solid blue;
+}
+
+.modal-title {
+  margin-bottom: 5px;
+}
+
+.add-product-form div {
+  margin: 10px 0;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-actions .btn-submit {
+  background-color: blue;
+}
+
+.form-actions .btn-cancel {
+  background-color: red;
+}
+
+.form-actions .btn {
+  padding: 10px;
+  border-radius: 5px;
+  width: 40%;
+}
+.from-span-error {
+  color: red;
+}
+
+.colors-div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.colors-div span {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 4px;
+  cursor: pointer;
+}
+.temp-color-div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.temp-color-span {
+  padding: 5px;
+  border-radius: 6px;
+  margin-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
